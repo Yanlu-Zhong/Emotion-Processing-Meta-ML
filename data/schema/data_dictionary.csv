@@ -1,0 +1,71 @@
+﻿column,description
+effect_size_id,Unique effect-size row identifier.
+study_id,Study-level identifier; multiple effect sizes can come from the same study.
+study_author,Original or derived column from the meta-analytic coding sheet.
+publication_year,Original or derived column from the meta-analytic coding sheet.
+study_title,Original or derived column from the meta-analytic coding sheet.
+publication_type,Original or derived column from the meta-analytic coding sheet.
+publication,Original or derived column from the meta-analytic coding sheet.
+publication_label,Human-readable label derived from the coded variable.
+language_type,Original or derived column from the meta-analytic coding sheet.
+language_type_label,Human-readable label derived from the coded variable.
+language_background,Original or derived column from the meta-analytic coding sheet.
+language_background_label,Human-readable label derived from the coded variable.
+nativeness,Original or derived column from the meta-analytic coding sheet.
+nativeness_label,Human-readable label derived from the coded variable.
+language_proficiency,"Coded language group: L1, advanced L2, or intermediate L2."
+language_proficiency_label,Human-readable label derived from the coded variable.
+word_type,Coded moderator variable from the meta-analysis.
+word_type_label,Human-readable label derived from the coded variable.
+valence,Coded moderator variable from the meta-analysis.
+valence_label,Human-readable label derived from the coded variable.
+arousal,Coded moderator variable from the meta-analysis.
+arousal_label,Human-readable label derived from the coded variable.
+concreteness,Coded moderator variable from the meta-analysis.
+concreteness_label,Human-readable label derived from the coded variable.
+frequency,Continuous lexical moderator used for meta-regression and ML features.
+length_raw,Continuous lexical moderator used for meta-regression and ML features.
+length_bin,Original or derived column from the meta-analytic coding sheet.
+otan,Continuous lexical moderator used for meta-regression and ML features.
+ptan,Continuous lexical moderator used for meta-regression and ML features.
+task,Coded moderator variable from the meta-analysis.
+task_label,Human-readable label derived from the coded variable.
+task_description,Original or derived column from the meta-analytic coding sheet.
+n,Original or derived column from the meta-analytic coding sheet.
+rts_emotion,Original or derived column from the meta-analytic coding sheet.
+sd_emotion,Original or derived column from the meta-analytic coding sheet.
+rts_control,Original or derived column from the meta-analytic coding sheet.
+sd_control,Original or derived column from the meta-analytic coding sheet.
+cohend,Original or derived column from the meta-analytic coding sheet.
+vd,Original or derived column from the meta-analytic coding sheet.
+j,Original or derived column from the meta-analytic coding sheet.
+hedges_g,Bias-corrected standardized mean difference; positive values indicate faster emotion-word processing relative to neutral controls after sign alignment.
+vg,Sampling variance for Hedges g.
+precision_weight,"Inverse-variance weight, computed as 1 / Vg."
+emotion_processing_advantage,"Binary ML target: 1 if Hedges g > 0, else 0."
+effect_direction,Original or derived column from the meta-analytic coding sheet.
+language_type_reported,Original or derived column from the meta-analytic coding sheet.
+word_type_reported,Original or derived column from the meta-analytic coding sheet.
+valence_reported,Original or derived column from the meta-analytic coding sheet.
+frequency_reported,Original or derived column from the meta-analytic coding sheet.
+frequency_reference_corpus,Original or derived column from the meta-analytic coding sheet.
+arousal_reported,Original or derived column from the meta-analytic coding sheet.
+reference_for_arousal,Original or derived column from the meta-analytic coding sheet.
+concreteness_reported,Original or derived column from the meta-analytic coding sheet.
+concreteness_reference,Original or derived column from the meta-analytic coding sheet.
+imageability_reported,Original or derived column from the meta-analytic coding sheet.
+imageability,Original or derived column from the meta-analytic coding sheet.
+length_reported,Original or derived column from the meta-analytic coding sheet.
+orthographic_neighborhood_size_reported,Original or derived column from the meta-analytic coding sheet.
+task_type_reported,Original or derived column from the meta-analytic coding sheet.
+focus_of_task,Original or derived column from the meta-analytic coding sheet.
+special_task_design,Original or derived column from the meta-analytic coding sheet.
+language_background_reported,Original or derived column from the meta-analytic coding sheet.
+number_of_participants_reported,Original or derived column from the meta-analytic coding sheet.
+rts_emotion_reported,Original or derived column from the meta-analytic coding sheet.
+sd_emotion_reported,Original or derived column from the meta-analytic coding sheet.
+rts_control_reported,Original or derived column from the meta-analytic coding sheet.
+sd_control_reported,Original or derived column from the meta-analytic coding sheet.
+hedges_g_original_sign,Original or derived column from the meta-analytic coding sheet.
+vg_original_sign,Original or derived column from the meta-analytic coding sheet.
+abs_hedges_g,Original or derived column from the meta-analytic coding sheet.

@@ -1,0 +1,4 @@
+model,metric,value
+Ridge + one-hot features,MAE,0.39345117730791507
+Ridge + one-hot features,RMSE,0.6782495898883645
+Ridge + one-hot features,R2,-0.26201831928569175

@@ -1,0 +1,34 @@
+variable,level,n
+language_proficiency_label,L1 speaker,328
+language_proficiency_label,intermediate L2 speaker,29
+language_proficiency_label,advanced L2 speaker,23
+language_proficiency_label,,11
+valence_label,negative,220
+valence_label,positive,171
+arousal_label,high arousal,274
+arousal_label,,76
+arousal_label,low arousal,41
+word_type_label,,234
+word_type_label,emotion-laden,114
+word_type_label,emotion-label,43
+concreteness_label,,174
+concreteness_label,concrete,115
+concreteness_label,abstract,102
+task_label,linguistic task,282
+task_label,emotional task,51
+task_label,irrelevant task,50
+task_label,,8
+language_type_label,English,169
+language_type_label,German,81
+language_type_label,Spanish,45
+language_type_label,Chinese,30
+language_type_label,Italian,16
+language_type_label,French,15
+language_type_label,Catalan,8
+language_type_label,Polish,7
+language_type_label,mixed,6
+language_type_label,Uyghur,4
+language_type_label,Turkish,4
+language_type_label,Finnish,2
+language_type_label,Korean,2
+language_type_label,Hungarian,2

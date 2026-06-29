@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: Emotion Word Processing Meta-Analysis for AI/ML Workflows
+message: Please cite this dataset and the associated Applied Psycholinguistics article.
+type: dataset
+authors:
+  - family-names: Zhong
+    given-names: Yanlu
+  - family-names: Liu
+    given-names: Lu
+  - family-names: Brehm
+    given-names: Laurel
+year: 2026
+preferred-citation:
+  type: article
+  title: The processing advantage of emotion words in L1 speakers and L2 speakers: A meta-analysis
+  authors:
+    - family-names: Zhong
+      given-names: Yanlu
+    - family-names: Liu
+      given-names: Lu
+    - family-names: Brehm
+      given-names: Laurel
+  journal: Applied Psycholinguistics
+  year: 2026
+  doi: 10.1017/S0142716426100630
+  url: https://doi.org/10.1017/S0142716426100630
+references:
+  - type: article
+    title: Affective and non-affective psycholinguistic norms for 500 Chinese three-character idiomatic expressions
+    authors:
+      - family-names: Zhong
+        given-names: Yanlu
+      - family-names: Shao
+        given-names: Yimei
+      - family-names: Yi
+        given-names: Wei
+    journal: Behavior Research Methods
+    year: 2025
+    volume: 57
+    doi: 10.3758/s13428-025-02633-2
