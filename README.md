@@ -70,22 +70,9 @@ The dataset includes emotional moderators such as valence, arousal, and emotion-
 
 ## Citation
 
-Please cite the main paper when using this dataset:
+If you use this dataset, code, or derived materials, please cite the main paper:
 
-```bibtex
-@article{zhong2026emotionwords,
-  title={The processing advantage of emotion words in L1 speakers and L2 speakers: A meta-analysis},
-  author={Zhong, Yanlu and Liu, Lu and Brehm, Laurel},
-  journal={Applied Psycholinguistics},
-  year={2026},
-  doi={10.1017/S0142716426100630},
-  url={https://doi.org/10.1017/S0142716426100630}
-}
-```
-
-A related resource on Chinese idiomatic emotional norms is:
-
-> Zhong, Y., Shao, Y., & Yi, W. (2025). *Affective and non-affective psycholinguistic norms for 500 Chinese three-character idiomatic expressions*. **Behavior Research Methods, 57**, 116. https://doi.org/10.3758/s13428-025-02633-2
+Zhong, Y., Liu, L., & Brehm, L. (2026). *The processing advantage of emotion words in L1 speakers and L2 speakers: A meta-analysis*. **Applied Psycholinguistics**. https://doi.org/10.1017/S0142716426100630
 
 ## License
 
